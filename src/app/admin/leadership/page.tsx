@@ -237,7 +237,7 @@ export default function AdminLeadershipPage() {
       {/* Add/Edit Modal */}
       {isModalOpen && (
         <div className="fixed inset-0 bg-black/50 flex items-center justify-center p-md z-50 overflow-y-auto">
-          <div className="bg-white dark:bg-surface-container-low max-w-lg w-full p-lg rounded-2xl border border-outline-variant/30 shadow-2xl relative space-y-md my-lg">
+          <div className="bg-white dark:bg-surface-container-low max-w-[512px] w-full p-lg rounded-2xl border border-outline-variant/30 shadow-2xl relative space-y-md my-lg">
             <button
               onClick={() => setIsModalOpen(false)}
               className="absolute top-md right-md text-on-surface-variant hover:text-primary transition-colors"

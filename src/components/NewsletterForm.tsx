@@ -35,7 +35,7 @@ export default function NewsletterForm() {
         <p className="font-body text-body-lg mb-lg max-w-2xl mx-auto opacity-90">
           Join the largest youth movement in the country and be the change you want to see. Together, we can build a better tomorrow.
         </p>
-        <form onSubmit={handleSubmit} className="flex flex-col md:flex-row justify-center gap-md max-w-xl mx-auto">
+        <form onSubmit={handleSubmit} className="flex flex-col md:flex-row justify-center gap-md max-w-[576px] mx-auto">
           <input
             type="email"
             required

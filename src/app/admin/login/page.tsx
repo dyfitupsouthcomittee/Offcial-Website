@@ -45,7 +45,7 @@ export default function AdminLoginPage() {
 
   return (
     <div className="min-h-screen bg-background dark:bg-black flex items-center justify-center px-gutter py-xl">
-      <div className="max-w-md w-full bg-white dark:bg-surface-container-low p-lg rounded-2xl border border-outline-variant/30 shadow-lg space-y-lg text-center">
+      <div className="max-w-[448px] w-full bg-white dark:bg-surface-container-low p-lg rounded-2xl border border-outline-variant/30 shadow-lg space-y-lg text-center">
         <div className="flex flex-col items-center gap-xs">
           <Image
             src="/logo.png"
