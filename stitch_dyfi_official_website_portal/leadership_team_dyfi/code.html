@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Leadership Team | DYFI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&amp;family=JetBrains+Mono:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(252, 249, 248, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 0.5px solid rgba(255, 255, 255, 0.5);
+        }
+        .card-hover-effect:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(175, 16, 26, 0.08);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-container": "#fff2f0",
+                      "on-primary-fixed": "#410003",
+                      "on-secondary-fixed-variant": "#454747",
+                      "tertiary-fixed": "#ffdad6",
+                      "surface-container": "#f0eded",
+                      "error": "#ba1a1a",
+                      "tertiary-container": "#d2312c",
+                      "on-secondary": "#ffffff",
+                      "inverse-primary": "#ffb3ac",
+                      "primary": "#af101a",
+                      "surface-tint": "#ba1a20",
+                      "primary-fixed-dim": "#ffb3ac",
+                      "surface-dim": "#dcd9d9",
+                      "on-secondary-container": "#616363",
+                      "error-container": "#ffdad6",
+                      "on-tertiary-container": "#fff2f0",
+                      "tertiary": "#ae1417",
+                      "surface-container-lowest": "#ffffff",
+                      "surface": "#fcf9f8",
+                      "on-secondary-fixed": "#1a1c1c",
+                      "on-tertiary": "#ffffff",
+                      "secondary-container": "#dfe0e0",
+                      "inverse-surface": "#313030",
+                      "surface-bright": "#fcf9f8",
+                      "surface-variant": "#e5e2e1",
+                      "on-primary": "#ffffff",
+                      "inverse-on-surface": "#f3f0ef",
+                      "secondary-fixed": "#e2e2e2",
+                      "primary-fixed": "#ffdad6",
+                      "secondary": "#5d5f5f",
+                      "on-surface": "#1c1b1b",
+                      "outline-variant": "#e4beba",
+                      "surface-container-highest": "#e5e2e1",
+                      "on-tertiary-fixed": "#410002",
+                      "on-surface-variant": "#5b403d",
+                      "background": "#fcf9f8",
+                      "primary-container": "#d32f2f",
+                      "on-primary-fixed-variant": "#930010",
+                      "on-error-container": "#93000a",
+                      "secondary-fixed-dim": "#c6c6c7",
+                      "on-background": "#1c1b1b",
+                      "outline": "#8f6f6c",
+                      "surface-container-low": "#f6f3f2",
+                      "on-error": "#ffffff",
+                      "tertiary-fixed-dim": "#ffb4ab",
+                      "on-tertiary-fixed-variant": "#93000b",
+                      "surface-container-high": "#eae7e7"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "xs": "0.5rem",
+                      "container-max": "1280px",
+                      "lg": "3rem",
+                      "xl": "5rem",
+                      "gutter": "24px",
+                      "md": "1.5rem",
+                      "sm": "1rem",
+                      "base": "4px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Hanken Grotesk"],
+                      "display-lg": ["Hanken Grotesk"],
+                      "headline-lg-mobile": ["Hanken Grotesk"],
+                      "headline-lg": ["Hanken Grotesk"],
+                      "headline-md": ["Hanken Grotesk"],
+                      "label-sm": ["JetBrains Mono"],
+                      "body-md": ["Hanken Grotesk"]
+              },
+              "fontSize": {
+                      "body-lg": ["1.25rem", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "display-lg": ["4.5rem", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "headline-lg-mobile": ["2rem", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "headline-lg": ["3rem", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "headline-md": ["2rem", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "label-sm": ["0.75rem", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "body-md": ["1rem", {"lineHeight": "1.6", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-fixed-dim selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md dock-full-width top-0 sticky z-50 border-b border-outline-variant/30 shadow-sm h-16">
+<div class="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-full">
+<a class="font-display-lg text-headline-md text-primary dark:text-inverse-primary tracking-tight" href="#">DYFI</a>
+<div class="hidden md:flex items-center gap-md">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Events Conducted</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Upcoming Events</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-sm text-label-sm" href="#">Leadership Team</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-md py-xs rounded-xl font-label-sm text-label-sm hover:bg-primary-container transition-all active:scale-95">Join Us</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative py-xl overflow-hidden bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-gutter relative z-10">
+<div class="max-w-3xl">
+<span class="font-label-sm text-label-sm text-primary mb-sm block uppercase tracking-widest">Our Strength</span>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-surface mb-md">Guided by Purpose, Led by Youth.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Meet the dedicated individuals driving systemic change across the nation. Our leadership structure ensures every voice is heard from the local unit to the state assembly.</p>
+</div>
+</div>
+<!-- Decorative Element -->
+<div class="absolute right-0 top-0 w-1/3 h-full opacity-10 pointer-events-none">
+
+</div>
+</section>
+<!-- State Leadership -->
+<section class="py-xl">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex items-end justify-between mb-lg border-l-4 border-primary pl-md">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">State Leadership</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">The visionaries steering the movement at the state level.</p>
+</div>
+<div class="hidden md:block">
+<span class="font-label-sm text-label-sm text-outline px-sm py-xs border border-outline rounded-full">2024 - 2026 Term</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- State Secretary -->
+<div class="group relative bg-surface-container-lowest rounded-xl p-md border border-outline-variant/30 card-hover-effect transition-all duration-300">
+<div class="aspect-[4/5] mb-md overflow-hidden rounded-lg bg-surface-container">
+<img alt="Portrait of State Secretary" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A professional headshot of a young male leader in a crisp white shirt, looking directly into the camera with a confident and approachable expression. The lighting is soft and natural, emphasizing a professional light-mode aesthetic. The background is a blurred modern office space with subtle red accents representing the DYFI brand identity. High-quality photography with sharp details and warm skin tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDe7wKdaRGXniSmJ-G8ZnyV2u_Wm3ZnLEp8NYpRancT9vsXq_824mkIM0dXY---6RgHG6N9rAdLYl3l87uHAwtTOoFxTSdQXGGwHF--yqeC4GVVP4Z9tPQm2AmRHWkYXG_SnH4B6ZeV45PbUANxhN5-8U5K8zE7eHN-cGbeUi89CP3m0_Ln3RaHj3RSG1I10j9NmsYc50kOgJHH7lb_twOogaKzvK1sRXWcr6k89vKPZklP4EEzDj6AzQiJdj5SeAsYRXKLHzwF7Vw"/>
+</div>
+<div class="space-y-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">State Secretary</span>
+<h3 class="font-headline-md text-headline-md">Arjun K. Prasad</h3>
+<p class="font-body-md text-body-md text-on-surface-variant italic">"Empowering the youth today for a sovereign tomorrow."</p>
+<div class="pt-sm flex gap-xs">
+<a class="p-xs bg-surface hover:bg-primary/10 rounded-full transition-colors" href="#"><span class="material-symbols-outlined text-[20px] text-primary">mail</span></a>
+<a class="p-xs bg-surface hover:bg-primary/10 rounded-full transition-colors" href="#"><span class="material-symbols-outlined text-[20px] text-primary">share</span></a>
+</div>
+</div>
+</div>
+<!-- State President -->
+<div class="group relative bg-surface-container-lowest rounded-xl p-md border border-outline-variant/30 card-hover-effect transition-all duration-300">
+<div class="aspect-[4/5] mb-md overflow-hidden rounded-lg bg-surface-container">
+<img alt="Portrait of State President" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A professional medium shot of a young female leader with a determined expression, wearing a stylish blazer over a red top. The setting is a minimalist library with soft natural light streaming from the side. The overall visual style is clean, modern, and activists-focused, utilizing a palette of whites and deep reds. The image conveys strength, inclusivity, and intelligence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBN4npPrxxB1sk6707I8zs5WNf9x5rIqXb5JY1NjH4OiyVKYmzXM6CUnb5Aweyhd5JWpJSlAqq-RjIEC5v44RfEbvCL_QvB_KLxVMrpOkYO5cBXm8SpxM4IR_IpSE61hVKkblMBapaj_5iqOsbZAd7iRh8J2Et7yelty9ykqYyy-0iUNNpJkKH938wxud5rnEJeo78RPbKzUCn54pv1yAZKH962ALNBA8fNrIFQNDDNg0gtK2YZkNNwIWvVnQ83Ieyzem2U2qp24rA"/>
+</div>
+<div class="space-y-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">State President</span>
+<h3 class="font-headline-md text-headline-md">Meera S. Nair</h3>
+<p class="font-body-md text-body-md text-on-surface-variant italic">"Social justice is not a goal; it's our ongoing responsibility."</p>
+<div class="pt-sm flex gap-xs">
+<a class="p-xs bg-surface hover:bg-primary/10 rounded-full transition-colors" href="#"><span class="material-symbols-outlined text-[20px] text-primary">mail</span></a>
+<a class="p-xs bg-surface hover:bg-primary/10 rounded-full transition-colors" href="#"><span class="material-symbols-outlined text-[20px] text-primary">share</span></a>
+</div>
+</div>
+</div>
+<!-- State Treasurer -->
+<div class="group relative bg-surface-container-lowest rounded-xl p-md border border-outline-variant/30 card-hover-effect transition-all duration-300">
+<div class="aspect-[4/5] mb-md overflow-hidden rounded-lg bg-surface-container">
+<img alt="Portrait of State Treasurer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A professional portrait of a male youth organizer in casual modern attire, smiling warmly. He is standing against a light grey wall with a minimalist design. The lighting is bright and even, highlighting a clean and trustworthy persona. The color scheme is consistent with a white-mode UI, featuring subtle pops of primary red in his accessories." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4qfPpp37Yr95rIwLjIyP6-M0EoJZXGCmufa4mTXN1S1Xblv-S8iUP1F6wamIPB5pyHVJ2a2WZK78zH7JxrJ-Os6m9cCeBI8m_aUy-5JSdY7ngFvJVFfJClCfEGxlHI30XFLkNRBYkJeH524MSj1PHVV7nCRo34y67RxMagQl1MMOXIVDh8YRg5CWzR2wL1xS1DBHURVb3G4nBSj9wVYeaA9_kFKU_6xKVz_Inh38EStH1WKq-9drjjEvUZOKk09Wq6AF5Esr2Go8"/>
+</div>
+<div class="space-y-xs">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">State Treasurer</span>
+<h3 class="font-headline-md text-headline-md">Rahul Vishwas</h3>
+<p class="font-body-md text-body-md text-on-surface-variant italic">"Transparency in action builds trust in the movement."</p>
+<div class="pt-sm flex gap-xs">
+<a class="p-xs bg-surface hover:bg-primary/10 rounded-full transition-colors" href="#"><span class="material-symbols-outlined text-[20px] text-primary">mail</span></a>
+<a class="p-xs bg-surface hover:bg-primary/10 rounded-full transition-colors" href="#"><span class="material-symbols-outlined text-[20px] text-primary">share</span></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- District Leadership (Bento Grid) -->
+<section class="py-xl bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="mb-lg text-center">
+<h2 class="font-headline-md text-headline-md text-on-surface">District Leadership</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs max-w-2xl mx-auto">Coordinating district-wide initiatives and grassroot campaigns to ensure effective implementation of state policies.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-md">
+<!-- District Coordinators -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-xl p-md border border-outline-variant/30 flex flex-col md:flex-row gap-md items-center">
+<div class="w-full md:w-1/3 aspect-square rounded-lg overflow-hidden shrink-0">
+<img alt="District Coordinator" class="w-full h-full object-cover" data-alt="A sharp, professional headshot of a female leader in her late 20s, wearing glasses and a confident smile. She is positioned in a modern workspace with blurred tech equipment in the background. The aesthetic is clean and corporate-activist, with high-key lighting and a sophisticated white-and-red palette. The image communicates leadership and organizational competence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6gV23Y2dk7WbVRNBFzOPNSS9D_-7yg-8tmumDnW8kOLJdqoUmJWRbJ1Zdo354XBEL4ne4Cf24LDIKT_0a770j8vZA0kNfxZqS8oPzuu7-FKkplNo0tZy1qQlmkyIdCh6niTeZ4eu6slgePKM7j29VZh1T_irXOiS2lpauObT3Ok4DCe42HMLKrWd69jIe1wL8ICHLLr1AHOYqB10rMRLkAcoldwGXRCchkyuMFSQSEXagGnTXUqdxBxYuTXP4S6cm3mquP3EOLDI"/>
+</div>
+<div class="flex-1 space-y-sm text-center md:text-left">
+<div>
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-wider">North District Coordinator</span>
+<h3 class="font-headline-md text-headline-md">Sangeetha Menon</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Sangeetha oversees all 14 units in the Northern sector, bringing over 6 years of community organizing experience to the table. She specializes in labor rights and youth employment seminars.</p>
+<div class="flex flex-wrap gap-xs justify-center md:justify-start">
+<span class="bg-secondary-container text-on-secondary-container px-sm py-[2px] rounded-full font-label-sm text-[10px]">LABOR RIGHTS</span>
+<span class="bg-secondary-container text-on-secondary-container px-sm py-[2px] rounded-full font-label-sm text-[10px]">STRATEGIC PLANNING</span>
+</div>
+</div>
+</div>
+<!-- Statistics Card -->
+<div class="md:col-span-4 bg-primary text-on-primary rounded-xl p-md flex flex-col justify-center items-center text-center space-y-sm">
+<span class="font-label-sm text-label-sm uppercase opacity-80">Our Reach</span>
+<div class="font-display-lg text-display-lg">14</div>
+<p class="font-headline-md text-headline-md">Districts Fully Organized</p>
+<p class="font-label-sm text-label-sm opacity-90">100% active participation in current term</p>
+</div>
+<!-- Small Unit Reps -->
+<div class="md:col-span-4 group bg-surface-container-lowest rounded-xl p-sm border border-outline-variant/30 hover:bg-surface transition-colors cursor-pointer">
+<div class="flex items-center gap-md">
+<div class="w-16 h-16 rounded-full bg-surface-container shrink-0 overflow-hidden">
+<img alt="Rep" class="w-full h-full object-cover" data-alt="A portrait of a young man with a friendly expression, standing in an outdoor urban setting with soft morning light. The image style is documentary-modern, capturing authentic youth energy. High clarity and vibrant yet natural color saturation that fits the DYFI activist brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADegnjllNQjDVT5uv7vre5wn5Xj0iGKhAmORa5837TLkJa_uSWOoGVfFFa1MHb_Aa35-MwLJiOdMRPfyTQrlENGvNG3jWN6tN6oysbKEtfM1Q0A2owlDRRpCoG2CA64wZujKYfS3pyvEM1B26aGQ_OiqlWWyX1DUcy72uF0DGWjeqlOuni7Z57GfPB5OqVQIBOeASCw2P8OxZDi1F1SEzuPODK5zAYktgvDENFHC-k12-r1U3fvWATO175lKPtHbgID20kTo1cpTc"/>
+</div>
+<div>
+<h4 class="font-body-lg font-bold">Kiran Dev</h4>
+<p class="font-label-sm text-on-surface-variant">South District Rep</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 group bg-surface-container-lowest rounded-xl p-sm border border-outline-variant/30 hover:bg-surface transition-colors cursor-pointer">
+<div class="flex items-center gap-md">
+<div class="w-16 h-16 rounded-full bg-surface-container shrink-0 overflow-hidden">
+<img alt="Rep" class="w-full h-full object-cover" data-alt="A close-up portrait of a female leader with a serene and focused expression. The background is a soft-focus garden, adding a touch of natural harmony. The visual style is crisp and professional, using high-density whitespace in its composition to maintain a modern aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCalCuJeN8DX4rIRE70WdUL_Kt7XhWyPlczkfPO-mtfm4KrGMTdKicoJYB-bfb3oE6IA7D80Jho4NSSDQWBJ5v5Mf_RjpMpJredxjpU8IsiARPvWbmoxrjjsU85Iy5sWp9IPWZsSV8zJlOU-U3osXrPrpLBXsxuBXohlollP9yduVtzBGzrt06jTcd5doDl-RiABshNeDhyLa_vWgcaycgQdzwWt5K19RM9fVuHmrwjiXwtsO8d3MHjykbtbleGa6usXKHMEXyBkIU"/>
+</div>
+<div>
+<h4 class="font-body-lg font-bold">Aiswarya Raj</h4>
+<p class="font-label-sm text-on-surface-variant">Central District Rep</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 group bg-surface-container-lowest rounded-xl p-sm border border-outline-variant/30 hover:bg-surface transition-colors cursor-pointer">
+<div class="flex items-center gap-md">
+<div class="w-16 h-16 rounded-full bg-surface-container shrink-0 overflow-hidden">
+<img alt="Rep" class="w-full h-full object-cover" data-alt="A professional headshot of a young male leader with short dark hair, wearing a casual red sweater. He has a direct and honest gaze. The lighting is high-key, providing a bright and optimistic atmosphere. The overall feel is trustworthy and modern activist-centered." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBn-tNKJDu2wCxU_lcYuEuU-dlc8gTtd7AUUTSHqcGtrxD0mTgSMw5-vPr49Yd2bat813_vD70UB9L2kDMtBsgHMVFJsbFUtLc3JV0zmIIn9cHNBOUjmMuxN8oOflsgWOXE9FAaEm7g9tZEeSZ7IcIxC_QwXKadOEX2bnRwfE5xUcEM_2LOwdNHhuQlf6KwmYS5MlGvmbVRy5GFZzC2myqWHnakC2_ak0YuETsXG2HgGU4xswkAxi1kRRE9T_nyuO2UjZAw2NFjEps"/>
+</div>
+<div>
+<h4 class="font-body-lg font-bold">Mohammed Fazal</h4>
+<p class="font-label-sm text-on-surface-variant">Coastal District Rep</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Local Unit Leaders -->
+<section class="py-xl">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex flex-col md:flex-row md:items-center gap-md justify-between mb-lg">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Local Unit Directory</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Connect with our local organizers in your area.</p>
+</div>
+<div class="flex items-center gap-sm">
+<div class="relative group">
+<input class="pl-xl pr-md py-sm bg-surface-container border border-outline-variant/30 rounded-xl font-body-md focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Search by Unit Name..." type="text"/>
+<span class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+</div>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse">
+<thead>
+<tr class="bg-surface-container border-b border-outline-variant/50">
+<th class="text-left py-md px-md font-label-sm text-label-sm uppercase text-on-surface-variant">Unit Name</th>
+<th class="text-left py-md px-md font-label-sm text-label-sm uppercase text-on-surface-variant">Unit President</th>
+<th class="text-left py-md px-md font-label-sm text-label-sm uppercase text-on-surface-variant">Focus Area</th>
+<th class="text-left py-md px-md font-label-sm text-label-sm uppercase text-on-surface-variant">Contact</th>
+<th class="text-right py-md px-md font-label-sm text-label-sm uppercase text-on-surface-variant">Action</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/20">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-md px-md font-body-md font-bold">Trivandrum City Unit</td>
+<td class="py-md px-md font-body-md text-on-surface">Anjali Varma</td>
+<td class="py-md px-md font-body-md"><span class="bg-tertiary-fixed text-on-tertiary-fixed-variant px-xs rounded font-label-sm text-[10px]">URBAN RENEWAL</span></td>
+<td class="py-md px-md font-label-sm text-label-sm text-on-surface-variant">tvm.city@dyfi.org</td>
+<td class="py-md px-md text-right"><button class="text-primary hover:underline font-label-sm">View Profile</button></td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-md px-md font-body-md font-bold">Kochi Metro Unit</td>
+<td class="py-md px-md font-body-md text-on-surface">Sebin Joseph</td>
+<td class="py-md px-md font-body-md"><span class="bg-tertiary-fixed text-on-tertiary-fixed-variant px-xs rounded font-label-sm text-[10px]">DIGITAL LITERACY</span></td>
+<td class="py-md px-md font-label-sm text-label-sm text-on-surface-variant">kochi.metro@dyfi.org</td>
+<td class="py-md px-md text-right"><button class="text-primary hover:underline font-label-sm">View Profile</button></td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-md px-md font-body-md font-bold">Calicut North Unit</td>
+<td class="py-md px-md font-body-md text-on-surface">Farsana Khan</td>
+<td class="py-md px-md font-body-md"><span class="bg-tertiary-fixed text-on-tertiary-fixed-variant px-xs rounded font-label-sm text-[10px]">WOMEN SAFETY</span></td>
+<td class="py-md px-md font-label-sm text-label-sm text-on-surface-variant">clt.north@dyfi.org</td>
+<td class="py-md px-md text-right"><button class="text-primary hover:underline font-label-sm">View Profile</button></td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-md px-md font-body-md font-bold">Palakkad Rural Unit</td>
+<td class="py-md px-md font-body-md text-on-surface">Shiva Das</td>
+<td class="py-md px-md font-body-md"><span class="bg-tertiary-fixed text-on-tertiary-fixed-variant px-xs rounded font-label-sm text-[10px]">AGRICO-RIGHTS</span></td>
+<td class="py-md px-md font-label-sm text-label-sm text-on-surface-variant">pkd.rural@dyfi.org</td>
+<td class="py-md px-md text-right"><button class="text-primary hover:underline font-label-sm">View Profile</button></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="mt-md text-center">
+<button class="font-label-sm text-label-sm text-primary border border-primary px-lg py-sm rounded-xl hover:bg-primary/5 transition-all">Load More Units</button>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-xl bg-inverse-surface text-on-primary-container">
+<div class="max-w-container-max mx-auto px-gutter flex flex-col md:flex-row items-center justify-between gap-lg">
+<div class="text-center md:text-left">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-xs">Aspire to lead?</h2>
+<p class="font-body-lg text-body-lg opacity-80">DYFI is always looking for passionate youth to take charge. Start your journey as a volunteer today.</p>
+</div>
+<div class="shrink-0">
+<button class="bg-primary text-on-primary px-xl py-md rounded-xl font-headline-md text-headline-md hover:scale-105 active:scale-95 transition-all shadow-lg shadow-primary/20">Become a Volunteer</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest border-t border-white/5">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-md w-full px-gutter py-xl max-w-container-max mx-auto">
+<div class="md:col-span-1">
+<div class="font-display-lg text-headline-md text-on-primary-container mb-md">DYFI</div>
+<p class="font-body-md text-body-md text-on-secondary-fixed-variant mb-md">Building a democratic future through active youth participation and social justice advocacy.</p>
+<div class="flex gap-sm">
+<a class="text-on-secondary-fixed-variant hover:text-on-primary-container" href="#"><span class="material-symbols-outlined">face_nod</span></a>
+<a class="text-on-secondary-fixed-variant hover:text-on-primary-container" href="#"><span class="material-symbols-outlined">public</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-label-sm text-label-sm font-bold text-primary mb-md">Quick Links</h4>
+<ul class="space-y-xs">
+<li><a class="font-label-sm text-label-sm text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all" href="#">Events Conducted</a></li>
+<li><a class="font-label-sm text-label-sm text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all" href="#">Upcoming Events</a></li>
+<li><a class="font-label-sm text-label-sm text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all" href="#">Our History</a></li>
+<li><a class="font-label-sm text-label-sm text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all" href="#">Press Releases</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-sm text-label-sm font-bold text-primary mb-md">Resources</h4>
+<ul class="space-y-xs">
+<li><a class="font-label-sm text-label-sm text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all" href="#">Privacy Policy</a></li>
+<li><a class="font-label-sm text-label-sm text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all" href="#">Terms of Service</a></li>
+<li><a class="font-label-sm text-label-sm text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all" href="#">Volunteer Portal</a></li>
+<li><a class="font-label-sm text-label-sm text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all" href="#">Sitemap</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-sm text-label-sm font-bold text-primary mb-md">Contact Us</h4>
+<p class="font-label-sm text-label-sm text-on-secondary-fixed-variant mb-sm">Central Committee Office, New Delhi</p>
+<p class="font-label-sm text-label-sm text-on-secondary-fixed-variant">contact@dyfi.org</p>
+<p class="font-label-sm text-label-sm text-on-secondary-fixed-variant">+91 11 2345 6789</p>
+</div>
+</div>
+<div class="w-full px-gutter py-md max-w-container-max mx-auto border-t border-white/5 text-center">
+<p class="font-label-sm text-label-sm text-on-secondary-fixed-variant">© 2024 Democratic Youth Federation of India. All Rights Reserved.</p>
+</div>
+</footer>
+<script>
+        // Smooth reveal interaction for cards
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.card-hover-effect').forEach(card => {
+            card.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-700');
+            observer.observe(card);
+        });
+
+        // Search highlight mock
+        document.querySelector('input[type="text"]').addEventListener('input', (e) => {
+            const term = e.target.value.toLowerCase();
+            const rows = document.querySelectorAll('tbody tr');
+            rows.forEach(row => {
+                const text = row.textContent.toLowerCase();
+                row.style.display = text.includes(term) ? '' : 'none';
+            });
+        });
+    </script>
+</body></html>

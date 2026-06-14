@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Events Conducted | DYFI - Democratic Youth Federation of India</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#fff2f0",
+                    "on-primary-fixed": "#410003",
+                    "on-secondary-fixed-variant": "#454747",
+                    "tertiary-fixed": "#ffdad6",
+                    "surface-container": "#f0eded",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#d2312c",
+                    "on-secondary": "#ffffff",
+                    "inverse-primary": "#ffb3ac",
+                    "primary": "#af101a",
+                    "surface-tint": "#ba1a20",
+                    "primary-fixed-dim": "#ffb3ac",
+                    "surface-dim": "#dcd9d9",
+                    "on-secondary-container": "#616363",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#fff2f0",
+                    "tertiary": "#ae1417",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#fcf9f8",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#dfe0e0",
+                    "inverse-surface": "#313030",
+                    "surface-bright": "#fcf9f8",
+                    "surface-variant": "#e5e2e1",
+                    "on-primary": "#ffffff",
+                    "inverse-on-surface": "#f3f0ef",
+                    "secondary-fixed": "#e2e2e2",
+                    "primary-fixed": "#ffdad6",
+                    "secondary": "#5d5f5f",
+                    "on-surface": "#1c1b1b",
+                    "outline-variant": "#e4beba",
+                    "surface-container-highest": "#e5e2e1",
+                    "on-tertiary-fixed": "#410002",
+                    "on-surface-variant": "#5b403d",
+                    "background": "#fcf9f8",
+                    "primary-container": "#d32f2f",
+                    "on-primary-fixed-variant": "#930010",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "on-background": "#1c1b1b",
+                    "outline": "#8f6f6c",
+                    "surface-container-low": "#f6f3f2",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb4ab",
+                    "on-tertiary-fixed-variant": "#93000b",
+                    "surface-container-high": "#eae7e7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "xs": "0.5rem",
+                    "container-max": "1280px",
+                    "lg": "3rem",
+                    "xl": "5rem",
+                    "gutter": "24px",
+                    "md": "1.5rem",
+                    "sm": "1rem",
+                    "base": "4px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Hanken Grotesk"],
+                    "display-lg": ["Hanken Grotesk"],
+                    "headline-lg-mobile": ["Hanken Grotesk"],
+                    "headline-lg": ["Hanken Grotesk"],
+                    "headline-md": ["Hanken Grotesk"],
+                    "label-sm": ["JetBrains Mono"],
+                    "body-md": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "body-lg": ["1.25rem", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["4.5rem", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-lg-mobile": ["2rem", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-lg": ["3rem", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "headline-md": ["2rem", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "label-sm": ["0.75rem", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "body-md": ["1rem", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .text-shadow-sm {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md text-primary dark:text-primary-fixed-dim docked full-width top-0 sticky border-b border-outline-variant/30 shadow-sm z-50">
+<div class="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-16">
+<div class="font-display-lg text-headline-md text-primary dark:text-inverse-primary tracking-tight">DYFI</div>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-md">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Home</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-sm text-label-sm" href="#">Events Conducted</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Upcoming Events</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Leadership Team</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Contact</a>
+<button class="ml-sm bg-primary text-on-primary px-md py-xs rounded-lg hover:bg-primary-container transition-all scale-95 active:opacity-80 font-label-sm text-label-sm">Join Us</button>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden p-xs" id="mobile-menu-toggle">
+<span class="material-symbols-outlined text-primary">menu</span>
+</button>
+</div>
+</nav>
+<!-- Header Section -->
+<header class="relative pt-24 pb-16 px-gutter bg-surface overflow-hidden">
+<div class="max-w-container-max mx-auto relative z-10">
+<div class="inline-flex items-center gap-xs mb-sm px-sm py-1 bg-primary-fixed text-on-primary-fixed rounded-full font-label-sm text-label-sm uppercase tracking-widest">
+<span class="material-symbols-outlined text-[14px]">history</span>
+                Legacy of Action
+            </div>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-primary mb-md max-w-3xl">Our Impact in Action: <span class="text-on-surface">Past Events</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">A curated archive of our movements, community services, and youth initiatives across the nation. We believe in documentation as a tool for inspiration.</p>
+</div>
+<!-- Decorative subtle background shape -->
+<div class="absolute -top-24 -right-24 w-96 h-96 bg-primary-container/5 rounded-full blur-3xl"></div>
+</header>
+<!-- Main Content: Filter and Grid -->
+<main class="max-w-container-max mx-auto px-gutter pb-xl">
+<!-- Filters Bar -->
+<div class="flex flex-wrap items-center gap-sm mb-lg border-b border-outline-variant/20 pb-md overflow-x-auto whitespace-nowrap scrollbar-hide">
+<button class="px-md py-xs rounded-full bg-primary text-on-primary font-label-sm text-label-sm shadow-sm transition-all hover:opacity-90 filter-btn active" data-filter="all">All Events</button>
+<button class="px-md py-xs rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm transition-all hover:bg-primary-container hover:text-on-primary-container filter-btn" data-filter="social-service">Social Service</button>
+<button class="px-md py-xs rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm transition-all hover:bg-primary-container hover:text-on-primary-container filter-btn" data-filter="awareness">Awareness</button>
+<button class="px-md py-xs rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm transition-all hover:bg-primary-container hover:text-on-primary-container filter-btn" data-filter="youth-conferences">Youth Conferences</button>
+<button class="px-md py-xs rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm transition-all hover:bg-primary-container hover:text-on-primary-container filter-btn" data-filter="environment">Environment</button>
+<button class="px-md py-xs rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm transition-all hover:bg-primary-container hover:text-on-primary-container filter-btn" data-filter="blood-donation">Blood Donation</button>
+<button class="px-md py-xs rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm transition-all hover:bg-primary-container hover:text-on-primary-container filter-btn" data-filter="education">Education</button>
+</div>
+<!-- Event Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md" id="event-grid">
+<!-- Event Card 1: Social Service -->
+<article class="group flex flex-col bg-surface rounded-xl overflow-hidden shadow-[0_10px_30px_rgba(211,47,47,0.05)] border border-surface-variant hover:shadow-[0_20px_40px_rgba(211,47,47,0.1)] transition-all duration-300 event-card" data-category="social-service">
+<div class="relative h-64 overflow-hidden">
+<img alt="Community Kitchen initiative" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A heart-warming documentary style photograph of young volunteers in red vests serving hot meals to elderly people in a sun-drenched community hall. The lighting is soft and golden, emphasizing a compassionate atmosphere. The composition shows movement and interaction, with a shallow depth of field focusing on a smiling volunteer. The overall aesthetic is clean, humanitarian, and modern." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0OspAO9x6jV2fyizY_toVmb0dByAhwPKBV5eYsVbWQqCVLE2oA_rDJO4ft5DOUE9iEXn-PH-9pTqexBqVeBJQNjyW1K45V-RUdssgOuHASKwIO84_DxlZ6_F9c_FZ6OTq1phhhw1YG7oZD1WU2zFrenNnHHUp78MJ6VMDEk94nWAuZwQAeTRtp36Co4Jb5x7JG6o1IVRR0n6Lz0hrAb_ynJwBN61zF4Pi_rD8BswbCOckMw74XPms2rMEKEcJ2oUk76tZY_DRr14"/>
+<div class="absolute top-sm left-sm bg-primary/90 text-on-primary px-sm py-1 rounded text-label-sm font-label-sm uppercase backdrop-blur-sm">Social Service</div>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<div class="flex items-center gap-xs text-secondary font-label-sm text-label-sm mb-xs">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                        Oct 12, 2023
+                        <span class="mx-xs">•</span>
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+                        Kochi, Kerala
+                    </div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm leading-tight group-hover:text-primary transition-colors">People's Kitchen Initiative</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-3 mb-md">Providing over 500 meals daily to the underprivileged during the monsoon crisis. Our volunteers organized logistics and cooking entirely through community funding.</p>
+<div class="mt-auto pt-md border-t border-outline-variant/10 flex justify-between items-center">
+<button class="flex items-center gap-xs text-primary font-bold hover:gap-sm transition-all font-label-sm text-label-sm uppercase">
+                            Gallery 
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Event Card 2: Environment -->
+<article class="group flex flex-col bg-surface rounded-xl overflow-hidden shadow-[0_10px_30px_rgba(211,47,47,0.05)] border border-surface-variant hover:shadow-[0_20px_40px_rgba(211,47,47,0.1)] transition-all duration-300 event-card" data-category="environment">
+<div class="relative h-64 overflow-hidden">
+<img alt="Tree Plantation Drive" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A wide-angle landscape shot of a lush green hillside being restored by a group of young activists planting saplings. The lighting is bright morning sun, creating vibrant greens and deep earthy tones. The sky is a clear blue, symbolizing hope and ecological renewal. The image has a crisp, high-definition quality with a focus on collective action and environmental sustainability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtfLiYZqMP4I11uesfNs0x2CHUwQ1cGPir4focOEmqBE8auZyTZpqL4P5fZuEHzNOgID2JQmgSHmnk8QecID7C-9xz_Fm0NzehAjojBAD7iHSunug8WZTiarHRmrXjEwrPa5_04lAs73g5-GEzkiHIJn_TzqfnGIOzCSkmtSylOuHd8bxltAxjrYIAOR1kC_e_0jpHX1HdNB1OVjV8AeSmxHSbnVb-HS5mizcFKAKIEUBNVpwFY0xQBg-T5p17xkU2g_VMOeLXAG0"/>
+<div class="absolute top-sm left-sm bg-primary/90 text-on-primary px-sm py-1 rounded text-label-sm font-label-sm uppercase backdrop-blur-sm">Environment</div>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<div class="flex items-center gap-xs text-secondary font-label-sm text-label-sm mb-xs">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                        Sept 05, 2023
+                        <span class="mx-xs">•</span>
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+                        Madurai, TN
+                    </div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm leading-tight group-hover:text-primary transition-colors">Green India afforestation</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-3 mb-md">Successful plantation of 10,000 indigenous saplings along the river banks to prevent soil erosion and promote local biodiversity.</p>
+<div class="mt-auto pt-md border-t border-outline-variant/10 flex justify-between items-center">
+<button class="flex items-center gap-xs text-primary font-bold hover:gap-sm transition-all font-label-sm text-label-sm uppercase">
+                            Gallery 
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Event Card 3: Blood Donation -->
+<article class="group flex flex-col bg-surface rounded-xl overflow-hidden shadow-[0_10px_30px_rgba(211,47,47,0.05)] border border-surface-variant hover:shadow-[0_20px_40px_rgba(211,47,47,0.1)] transition-all duration-300 event-card" data-category="blood-donation">
+<div class="relative h-64 overflow-hidden">
+<img alt="Blood Donation Camp" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="An interior shot of a modern, clean medical facility where young donors are comfortably seated in red reclining chairs. Medical professionals are attending to them with care. The color palette is sterile whites and warm wooden textures with pops of vibrant DYFI red. The mood is clinical yet heroic and community-focused. High-key lighting creates a sense of safety and professional medical standards." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFZc5flyWto5_Nm0kcLGGPPQ-d4MQOGydmWRru6N98QyBUdDwPsgyP_Vi7hrZvsFOOtAm_LbbZJ8Xo64TzdfCYZrYqpd8YH1M0RD3SbAQoaoESJ6HNcH7Dt1sbvv-6W86P5IxuyTIeliywDbCtMFPE_rBbRLM6pMAn4I517Y8mJTdwa04tSfZdw7RGMQ_pzJxoMn-dSM7O61v0XYsZiCskCRcncsZ-4mF2gj7BJ1_KVxQYBd6JoUFBlofg_Hpnz-jlQtsGbt__0Ks"/>
+<div class="absolute top-sm left-sm bg-primary/90 text-on-primary px-sm py-1 rounded text-label-sm font-label-sm uppercase backdrop-blur-sm">Blood Donation</div>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<div class="flex items-center gap-xs text-secondary font-label-sm text-label-sm mb-xs">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                        Aug 15, 2023
+                        <span class="mx-xs">•</span>
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+                        Kolkata, WB
+                    </div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm leading-tight group-hover:text-primary transition-colors">Independence Blood Camp</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-3 mb-md">Commemorating Independence Day by collecting 1500+ units of blood for local government hospitals. A record-breaking youth participation event.</p>
+<div class="mt-auto pt-md border-t border-outline-variant/10 flex justify-between items-center">
+<button class="flex items-center gap-xs text-primary font-bold hover:gap-sm transition-all font-label-sm text-label-sm uppercase">
+                            Gallery 
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Event Card 4: Youth Conferences -->
+<article class="group flex flex-col bg-surface rounded-xl overflow-hidden shadow-[0_10px_30px_rgba(211,47,47,0.05)] border border-surface-variant hover:shadow-[0_20px_40px_rgba(211,47,47,0.1)] transition-all duration-300 event-card" data-category="youth-conferences">
+<div class="relative h-64 overflow-hidden">
+<img alt="Youth Conference" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A dynamic shot of a large auditorium filled with energetic youth. The stage is lit with professional blue and red stage lights. A young speaker is gesturing passionately at a podium decorated with secular and progressive symbols. The audience is blurred in the foreground, creating a cinematic depth. The atmosphere is electric, intellectual, and revolutionary. Professional corporate event photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVCnTNUruDBGE6ipA3l2AIvF6gmg3XIeuFCcLZOCAtS7M-ugai6hkaRN610SOPToIte-nG3BQJuPe_zgN2GDbn5IZfjrOh5QyhY9_fEWkWundkO8x8sLpHiT-lKsm6EO8XWd1QjzxqX0wCTmIHlU-dps5c1f8LG1tjNVsDAemc9yvB0a6VPcur3yi7mqTICcwbnpDh-Jy67xxp4etSjBWcBDI2AOH4JMjJm3TIPDgZNkwve4Dm-fPJQ-KTunzqRXs_34vAOQDd35s"/>
+<div class="absolute top-sm left-sm bg-primary/90 text-on-primary px-sm py-1 rounded text-label-sm font-label-sm uppercase backdrop-blur-sm">Youth Conferences</div>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<div class="flex items-center gap-xs text-secondary font-label-sm text-label-sm mb-xs">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                        July 20, 2023
+                        <span class="mx-xs">•</span>
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+                        New Delhi
+                    </div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm leading-tight group-hover:text-primary transition-colors">Employment Rights Seminar</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-3 mb-md">A national-level dialogue on the changing landscape of youth employment and workers' rights in the gig economy. Attended by delegates from 12 states.</p>
+<div class="mt-auto pt-md border-t border-outline-variant/10 flex justify-between items-center">
+<button class="flex items-center gap-xs text-primary font-bold hover:gap-sm transition-all font-label-sm text-label-sm uppercase">
+                            Gallery 
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Event Card 5: Awareness -->
+<article class="group flex flex-col bg-surface rounded-xl overflow-hidden shadow-[0_10px_30px_rgba(211,47,47,0.05)] border border-surface-variant hover:shadow-[0_20px_40px_rgba(211,47,47,0.1)] transition-all duration-300 event-card" data-category="awareness">
+<div class="relative h-64 overflow-hidden">
+<img alt="Awareness Workshop" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A close-up shot of a diverse group of people sitting in a circle during an interactive workshop. They are looking at a whiteboard with colorful diagrams about human rights and constitutional law. The room is filled with soft, natural light coming through large windows. The aesthetic is academic yet accessible and friendly. Deep focal point on the expressive faces of the participants." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBotzwqi3miSxIdDg2jpCDK2pT6C-kB4ITJf3vRFKNWGAOThTjRWifZQWHKLKabHGWeFhZ8LyiXdijQcXUJsvqQ_ZtyXFH__BKdH-SswfvoePgxQTF51DOEf-7FuU-GU-r9dCdDOLgSYuOjtI0iRSVpwXbr2DPCTMmCuFAxrR1SNORlwI9RpKfBr5uiojwAJ2AmCSxOy7LmleLQpErEveMzNAT9RibmTOHZ2u-Of7cyXbXsHdzsqW58deOH4idhjDCCMWAeYyI07Jw"/>
+<div class="absolute top-sm left-sm bg-primary/90 text-on-primary px-sm py-1 rounded text-label-sm font-label-sm uppercase backdrop-blur-sm">Awareness</div>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<div class="flex items-center gap-xs text-secondary font-label-sm text-label-sm mb-xs">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                        June 12, 2023
+                        <span class="mx-xs">•</span>
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+                        Bengaluru, KA
+                    </div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm leading-tight group-hover:text-primary transition-colors">Digital Literacy Workshop</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-3 mb-md">Empowering rural youth with basic coding and cyber-security awareness to bridge the digital divide in marginalized communities.</p>
+<div class="mt-auto pt-md border-t border-outline-variant/10 flex justify-between items-center">
+<button class="flex items-center gap-xs text-primary font-bold hover:gap-sm transition-all font-label-sm text-label-sm uppercase">
+                            Gallery 
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Event Card 6: Education -->
+<article class="group flex flex-col bg-surface rounded-xl overflow-hidden shadow-[0_10px_30px_rgba(211,47,47,0.05)] border border-surface-variant hover:shadow-[0_20px_40px_rgba(211,47,47,0.1)] transition-all duration-300 event-card" data-category="education">
+<div class="relative h-64 overflow-hidden">
+<img alt="Education Drive" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A cozy, vibrant village library filled with books and children reading. The lighting is warm and inviting, using a mix of natural light and soft indoor lamps. A volunteer is reading a story to a group of captivated kids. The space is decorated with educational posters and student artwork. The style is documentary-photography focused on community empowerment and the joy of learning." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDF5IR0SmIOkPIO3EvqV-P9Za8iCwWVwy8_p-jG-RVzbeDc22rYgh9AKiSE10FywCZdOdLqrlOrejtmz69gpgr941jTh6fJ5x11O63BWmjvcLrRLb2LKDn_z_u3pB8bjD4jFWhEE_xuDfKq0vmDmSWuGgdIdmKMywwEjG29fCkKl_wMRqp3jtlyhLWkhH7DDvnYeyDrsaiDmTT2HxPO-R_0I7EcIuiTMD_6mxzrapszl9XeFLvuLyC_Cgpvp2kKSepLCbTQhPQGId8"/>
+<div class="absolute top-sm left-sm bg-primary/90 text-on-primary px-sm py-1 rounded text-label-sm font-label-sm uppercase backdrop-blur-sm">Education</div>
+</div>
+<div class="p-md flex flex-col flex-grow">
+<div class="flex items-center gap-xs text-secondary font-label-sm text-label-sm mb-xs">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                        May 30, 2023
+                        <span class="mx-xs">•</span>
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+                        Thiruvananthapuram
+                    </div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm leading-tight group-hover:text-primary transition-colors">Rural Library Foundation</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-3 mb-md">Successfully inaugurated 15 mobile libraries to reach remote villages, ensuring access to literature and competitive exam resources for all.</p>
+<div class="mt-auto pt-md border-t border-outline-variant/10 flex justify-between items-center">
+<button class="flex items-center gap-xs text-primary font-bold hover:gap-sm transition-all font-label-sm text-label-sm uppercase">
+                            Gallery 
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+<!-- Load More Section -->
+<div class="mt-xl flex justify-center">
+<button class="flex items-center gap-sm px-xl py-md bg-surface-container text-primary font-bold rounded-lg border border-outline-variant/30 hover:bg-surface-container-high transition-all active:scale-95">
+<span class="material-symbols-outlined">history</span>
+                View Archived Records (2020-2022)
+            </button>
+</div>
+</main>
+<!-- Impact Stats (Bento Style) -->
+<section class="bg-surface-container-low py-xl px-gutter">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<div class="glass-card p-lg rounded-xl flex flex-col items-center text-center">
+<span class="text-primary font-display-lg text-headline-lg mb-xs">450+</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Events Conducted in 2023</span>
+</div>
+<div class="glass-card p-lg rounded-xl flex flex-col items-center text-center">
+<span class="text-primary font-display-lg text-headline-lg mb-xs">25k</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Active Youth Participants</span>
+</div>
+<div class="glass-card p-lg rounded-xl flex flex-col items-center text-center">
+<span class="text-primary font-display-lg text-headline-lg mb-xs">12</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">States Represented</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest full-width bottom">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-md w-full px-gutter py-xl max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="font-display-lg text-headline-md text-on-primary-container mb-md">DYFI</div>
+<p class="text-on-secondary-fixed-variant font-body-md text-body-md">Democratic Youth Federation of India - Fighting for the rights of the youth since 1980.</p>
+</div>
+<div>
+<h4 class="text-primary-fixed dark:text-primary font-bold mb-md">Quick Links</h4>
+<ul class="space-y-sm">
+<li><a class="text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all font-label-sm text-label-sm" href="#">Privacy Policy</a></li>
+<li><a class="text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all font-label-sm text-label-sm" href="#">Terms of Service</a></li>
+<li><a class="text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all font-label-sm text-label-sm" href="#">Volunteer Portal</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-primary-fixed dark:text-primary font-bold mb-md">Contact Us</h4>
+<p class="text-on-secondary-fixed-variant font-body-md text-body-md mb-xs">Central Committee Office</p>
+<p class="text-on-secondary-fixed-variant font-body-md text-body-md">info@dyfi.org</p>
+</div>
+<div>
+<h4 class="text-primary-fixed dark:text-primary font-bold mb-md">Newsletter</h4>
+<div class="flex">
+<input class="w-full bg-surface-variant border-none rounded-l-lg px-md py-xs focus:ring-1 focus:ring-primary" placeholder="Email address" type="email"/>
+<button class="bg-primary text-on-primary px-md py-xs rounded-r-lg hover:bg-primary-container transition-all">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="border-t border-outline-variant/10 py-md px-gutter text-center">
+<p class="text-on-secondary-fixed-variant font-label-sm text-label-sm">© 2024 Democratic Youth Federation of India. All Rights Reserved.</p>
+</div>
+</footer>
+<script>
+        // Simple Filtering Logic
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const eventCards = document.querySelectorAll('.event-card');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Update button UI
+                filterButtons.forEach(btn => {
+                    btn.classList.remove('bg-primary', 'text-on-primary');
+                    btn.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+                });
+                button.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+                button.classList.add('bg-primary', 'text-on-primary');
+
+                const filter = button.getAttribute('data-filter');
+
+                eventCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'flex';
+                        card.style.opacity = '0';
+                        setTimeout(() => {
+                            card.style.opacity = '1';
+                            card.style.transition = 'opacity 0.3s ease-in-out';
+                        }, 10);
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Micro-interaction for gallery buttons
+        const galleryBtns = document.querySelectorAll('button:has(span:contains("arrow_forward"))');
+        galleryBtns.forEach(btn => {
+            btn.addEventListener('mouseenter', () => {
+                btn.querySelector('span').style.transform = 'translateX(5px)';
+            });
+            btn.addEventListener('mouseleave', () => {
+                btn.querySelector('span').style.transform = 'translateX(0px)';
+            });
+        });
+
+        // Intersection Observer for scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        eventCards.forEach(card => {
+            card.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-700');
+            observer.observe(card);
+        });
+    </script>
+</body></html>

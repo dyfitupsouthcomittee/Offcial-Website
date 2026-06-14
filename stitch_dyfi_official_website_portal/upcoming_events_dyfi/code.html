@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Upcoming Events | DYFI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&family=JetBrains+Mono:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#fff2f0",
+                    "on-primary-fixed": "#410003",
+                    "on-secondary-fixed-variant": "#454747",
+                    "tertiary-fixed": "#ffdad6",
+                    "surface-container": "#f0eded",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#d2312c",
+                    "on-secondary": "#ffffff",
+                    "inverse-primary": "#ffb3ac",
+                    "primary": "#af101a",
+                    "surface-tint": "#ba1a20",
+                    "primary-fixed-dim": "#ffb3ac",
+                    "surface-dim": "#dcd9d9",
+                    "on-secondary-container": "#616363",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-container": "#fff2f0",
+                    "tertiary": "#ae1417",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#fcf9f8",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#dfe0e0",
+                    "inverse-surface": "#313030",
+                    "surface-bright": "#fcf9f8",
+                    "surface-variant": "#e5e2e1",
+                    "on-primary": "#ffffff",
+                    "inverse-on-surface": "#f3f0ef",
+                    "secondary-fixed": "#e2e2e2",
+                    "primary-fixed": "#ffdad6",
+                    "secondary": "#5d5f5f",
+                    "on-surface": "#1c1b1b",
+                    "outline-variant": "#e4beba",
+                    "surface-container-highest": "#e5e2e1",
+                    "on-tertiary-fixed": "#410002",
+                    "on-surface-variant": "#5b403d",
+                    "background": "#fcf9f8",
+                    "primary-container": "#d32f2f",
+                    "on-primary-fixed-variant": "#930010",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "on-background": "#1c1b1b",
+                    "outline": "#8f6f6c",
+                    "surface-container-low": "#f6f3f2",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb4ab",
+                    "on-tertiary-fixed-variant": "#93000b",
+                    "surface-container-high": "#eae7e7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "xs": "0.5rem",
+                    "container-max": "1280px",
+                    "lg": "3rem",
+                    "xl": "5rem",
+                    "gutter": "24px",
+                    "md": "1.5rem",
+                    "sm": "1rem",
+                    "base": "4px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Hanken Grotesk"],
+                    "display-lg": ["Hanken Grotesk"],
+                    "headline-lg-mobile": ["Hanken Grotesk"],
+                    "headline-lg": ["Hanken Grotesk"],
+                    "headline-md": ["Hanken Grotesk"],
+                    "label-sm": ["JetBrains Mono"],
+                    "body-md": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "body-lg": ["1.25rem", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["4.5rem", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-lg-mobile": ["2rem", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-lg": ["3rem", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "headline-md": ["2rem", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "label-sm": ["0.75rem", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "body-md": ["1rem", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(252, 249, 248, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 0.5px solid rgba(255, 255, 255, 0.3);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-shadow-sm {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md sticky top-0 z-50 border-b border-outline-variant/30 shadow-sm">
+<div class="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-16">
+<div class="font-display-lg text-headline-md text-primary dark:text-inverse-primary tracking-tight">DYFI</div>
+<nav class="hidden md:flex items-center space-x-md">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Events Conducted</a>
+<a class="font-label-sm text-label-sm text-primary font-bold border-b-2 border-primary pb-1" href="#">Upcoming Events</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Leadership Team</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<button class="bg-primary text-on-primary px-md py-xs rounded-lg font-label-sm text-label-sm uppercase tracking-wider hover:opacity-90 transition-all active:scale-95">
+                Join Us
+            </button>
+</div>
+</header>
+<main>
+<!-- Hero Section: Featured Campaign -->
+<section class="relative w-full overflow-hidden pt-xl pb-lg">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-15 grayscale" data-alt="A powerful wide-angle photograph of a large, diverse crowd of young activists marching down a city street at sunset. The lighting is dramatic and warm, with long shadows and a sense of collective purpose. The visual style is high-contrast and journalistic, emphasizing the textures of the urban environment and the determined expressions of the protesters. The color palette is dominated by muted earth tones with occasional sparks of vibrant primary red from banners." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA67gPGkt8DDhNDhEYzGDd7efw9Om-MLMyqzxVYfW4z-JyH6oYlDnpa3_vDtIqBw2bpiDcm_JCm0BAx7Fbju2YH2tayyU89fIx9_PxeJn05LI9ADONBgAiXWdwlPeBFNin0x0r7Do2E2jkaYGct5Fo-k4Tn9FP3rFq0XPs4EfEQ7XJ3_w-Vy9drtv5M1eQcFGFLVfeKVDVPjC9qplp4-2whFLvoW-Q-vjIgS-QtxZX1DgrUH2NY3Cjzs7U42JfApaWt5ANZXtDvHfM"/>
+<div class="absolute inset-0 bg-gradient-to-b from-background via-background/80 to-background"></div>
+</div>
+<div class="relative z-10 px-gutter max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-lg items-center">
+<div class="lg:col-span-7">
+<span class="inline-block bg-primary-container text-on-primary-container px-sm py-xs font-label-sm text-label-sm rounded-full mb-md uppercase tracking-widest">Featured Campaign</span>
+<h1 class="font-display-lg text-headline-lg lg:text-display-lg text-on-surface mb-md">Youth for Universal Education & Employment</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-lg">
+                            We are launching our nationwide tour to demand fair opportunities for every young citizen. Join thousands of voices as we advocate for policy changes that matter.
+                        </p>
+<div class="flex flex-wrap gap-md">
+<button class="bg-primary text-on-primary px-lg py-sm rounded-xl font-label-sm text-label-sm flex items-center gap-xs shadow-lg hover:shadow-primary/20 transition-all active:scale-95">
+                                REGISTER FOR KICKOFF
+                                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+<button class="border border-primary text-primary px-lg py-sm rounded-xl font-label-sm text-label-sm hover:bg-primary/5 transition-all">
+                                VIEW CAMPAIGN DETAILS
+                            </button>
+</div>
+</div>
+<div class="lg:col-span-5">
+<!-- Imminent Event Countdown -->
+<div class="glass-panel p-lg rounded-xl border border-outline-variant/30 shadow-xl relative overflow-hidden">
+<div class="absolute top-0 right-0 p-sm opacity-10">
+<span class="material-symbols-outlined text-[120px]" style="font-variation-settings: 'wght' 200;">schedule</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-sm">Next Big Event</h3>
+<p class="font-label-sm text-label-sm text-secondary mb-lg uppercase tracking-tight">National Youth Convention - New Delhi</p>
+<div class="grid grid-cols-4 gap-sm text-center mb-lg" id="countdown">
+<div class="bg-surface p-sm rounded-lg border border-outline-variant/20">
+<span class="block font-headline-lg text-headline-lg text-on-surface" id="days">08</span>
+<span class="font-label-sm text-[10px] text-secondary uppercase">Days</span>
+</div>
+<div class="bg-surface p-sm rounded-lg border border-outline-variant/20">
+<span class="block font-headline-lg text-headline-lg text-on-surface" id="hours">14</span>
+<span class="font-label-sm text-[10px] text-secondary uppercase">Hrs</span>
+</div>
+<div class="bg-surface p-sm rounded-lg border border-outline-variant/20">
+<span class="block font-headline-lg text-headline-lg text-on-surface" id="minutes">42</span>
+<span class="font-label-sm text-[10px] text-secondary uppercase">Min</span>
+</div>
+<div class="bg-surface p-sm rounded-lg border border-outline-variant/20">
+<span class="block font-headline-lg text-headline-lg text-primary" id="seconds">30</span>
+<span class="font-label-sm text-[10px] text-secondary uppercase">Sec</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md italic">
+                                "Our unity is our greatest strength. Be there to witness history."
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Events List Section -->
+<section class="py-xl bg-surface-container-low/30">
+<div class="px-gutter max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-xl gap-md">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-xs">Upcoming Programs</h2>
+<p class="font-body-lg text-body-lg text-secondary">Join us in your city and be the change.</p>
+</div>
+<div class="flex gap-sm">
+<button class="p-xs rounded-full border border-outline-variant hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+<select class="bg-transparent border-outline-variant rounded-lg font-label-sm text-label-sm py-xs pl-sm pr-lg text-on-surface-variant focus:ring-primary focus:border-primary">
+<option>All Regions</option>
+<option>North India</option>
+<option>South India</option>
+<option>East India</option>
+<option>West India</option>
+</select>
+</div>
+</div>
+<!-- Bento-ish Grid of Events -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Event Card 1 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden hover:shadow-lg transition-all duration-300">
+<div class="relative h-56 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An atmospheric, close-up photograph of young people engaged in a passionate discussion in a modern communal workspace. The lighting is soft and directional, creating a warm, collaborative mood with deep shadows. The visual style is contemporary and candid, featuring high-quality photography with a shallow depth of field that highlights the focus of the participants. The color palette consists of cool grays, warm wood tones, and distinct accents of primary red in the background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuApYSsLd8FuaJysdNbJy-nV73wZuJ62usrejKJ3F0xYx7AJEYaPTXUcgg-WpAwlHDzCkzEQOny8xu9Q3IgMpTcRMhZgiZFCdGeDLNx9t43h9upNhbTUxNA2rvNy6BDiyQqBN0Vo7VmPBJ035QkQvb_pMN-AzZlzIZ8cDC4Y7KXoQNUuwVXG2C160AD60TJg66w-KexbgMZdUnSGOC-_p5T6Ccq2N7GayVHnm5sWwfRmZuOGyl_rUL3A-V1QzZsBIlr7WteQhtNUfSI"/>
+<div class="absolute top-4 left-4 bg-primary text-on-primary px-sm py-base rounded font-label-sm text-label-sm uppercase">22 OCT</div>
+</div>
+<div class="p-lg flex-1 flex flex-col">
+<div class="flex items-center gap-xs text-secondary mb-xs">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span class="font-label-sm text-[11px] uppercase tracking-wider">Public Library Hall, Kolkata</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm group-hover:text-primary transition-colors">Cultural Sovereignty Seminar</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg line-clamp-3">
+                                Discussing the impact of globalism on local traditions and the role of youth in preserving cultural diversity in a digital age.
+                            </p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex items-center gap-xs text-secondary">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="font-label-sm text-label-sm">10:00 AM</span>
+</div>
+<button class="bg-primary-container text-on-primary-container px-md py-xs rounded-lg font-label-sm text-label-sm hover:brightness-110 active:scale-95 transition-all">Register</button>
+</div>
+</div>
+</div>
+<!-- Event Card 2 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden hover:shadow-lg transition-all duration-300">
+<div class="relative h-56 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A cinematic, wide shot of an outdoor community cleanup drive involving enthusiastic young volunteers. The scene is illuminated by the bright, natural light of a clear morning, creating a hopeful and energetic atmosphere. The visual style is clean and vibrant, with a focus on movement and community action. The palette features fresh greens of the park, crisp whites of the volunteers' t-shirts, and bold red logos representing the organization." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlB0SmHYTyBno1uZ9EETJ2nKCBU4SyDvSnOkE-xoSfuqYMUWpR3fxURqaPy153pNO8IYdPlfQwErGIapsO0qz_xPmSJYv6lsXL1_jfRuPsigViiUaXRwTmMxb_T1NORPib9VNwYF6fCXm1aJBVoI0wpCwePWoKDvdO7Un9p0sYt7lZgOGMWHXa2xw1vkKDj7sRtZFZtcIbGH-8lvlGPF7xApEdQq-Q9238KUAvUat57N8qY9A4Bn2xu3ttUTWi4j3m7g6yJa-u0-I"/>
+<div class="absolute top-4 left-4 bg-primary text-on-primary px-sm py-base rounded font-label-sm text-label-sm uppercase">25 OCT</div>
+</div>
+<div class="p-lg flex-1 flex flex-col">
+<div class="flex items-center gap-xs text-secondary mb-xs">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span class="font-label-sm text-[11px] uppercase tracking-wider">Gandhi Maidan, Patna</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm group-hover:text-primary transition-colors">Green City Initiative</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg line-clamp-3">
+                                A massive tree plantation drive and plastic-free awareness campaign. Join us to make our cities breathable again.
+                            </p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex items-center gap-xs text-secondary">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="font-label-sm text-label-sm">07:30 AM</span>
+</div>
+<button class="bg-primary-container text-on-primary-container px-md py-xs rounded-lg font-label-sm text-label-sm hover:brightness-110 active:scale-95 transition-all">Register</button>
+</div>
+</div>
+</div>
+<!-- Event Card 3 -->
+<div class="group flex flex-col bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden hover:shadow-lg transition-all duration-300">
+<div class="relative h-56 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A professional and sleek photograph of a speaker addressing a diverse audience from a minimalist podium during an evening symposium. The lighting is sophisticated and focused, with a cool blue ambient fill and a sharp spotlight on the stage. The visual style is high-end and intellectual, emphasizing clarity and architectural form. The color palette is dominated by deep blues and charcoals, with a striking red accent on the organization's branding displayed on a screen." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoFf15pYicAD8iUAw0ALAm7L3hi98g470uxbcz3hO2cXltgS0vnyFTW9py_a3_sKjGx13c-nCRQVgqzca6uh_9ZhnjUxEDTovOJXXJfhYnJxJZXgwBJkAmKCUnMFnCiitK1-KE0iSyq9jeUK0KWHihjCsXbJPrphXMKq-ff89dPCUXtUHsX5Y6UTT4UHp5Gkf6Lcwa_IVbMy8URozK-1ayZI9sFf2plNfRf7oCNoqp8SLKd7931acfjjof3HysZ4tOUU5xZT5H7W0"/>
+<div class="absolute top-4 left-4 bg-primary text-on-primary px-sm py-base rounded font-label-sm text-label-sm uppercase">30 OCT</div>
+</div>
+<div class="p-lg flex-1 flex flex-col">
+<div class="flex items-center gap-xs text-secondary mb-xs">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span class="font-label-sm text-[11px] uppercase tracking-wider">Town Hall, Kochi</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm group-hover:text-primary transition-colors">Youth Leadership Summit</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg line-clamp-3">
+                                Training the next generation of leaders. Workshops on public speaking, constitutional rights, and grassroots organizing.
+                            </p>
+<div class="mt-auto flex items-center justify-between">
+<div class="flex items-center gap-xs text-secondary">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="font-label-sm text-label-sm">11:00 AM</span>
+</div>
+<button class="bg-primary-container text-on-primary-container px-md py-xs rounded-lg font-label-sm text-label-sm hover:brightness-110 active:scale-95 transition-all">Register</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Load More / Pagination -->
+<div class="mt-xl flex justify-center">
+<button class="group flex items-center gap-sm text-secondary hover:text-primary transition-all">
+<span class="font-label-sm text-label-sm uppercase tracking-widest">Discover more events</span>
+<span class="material-symbols-outlined group-hover:translate-y-1 transition-transform">expand_more</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Final CTA: Impact Stats -->
+<section class="py-xl bg-primary-container text-on-primary-container">
+<div class="px-gutter max-w-container-max mx-auto text-center">
+<h2 class="font-headline-lg text-headline-lg mb-lg">Powering the Movement with You</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-lg mb-xl">
+<div class="flex flex-col items-center">
+<span class="font-headline-lg text-headline-lg mb-xs tabular-nums" id="stat-1">0</span>
+<span class="font-label-sm text-label-sm uppercase opacity-80">Events This Year</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-headline-lg text-headline-lg mb-xs tabular-nums" id="stat-2">0</span>
+<span class="font-label-sm text-label-sm uppercase opacity-80">Active Volunteers</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-headline-lg text-headline-lg mb-xs tabular-nums" id="stat-3">0</span>
+<span class="font-label-sm text-label-sm uppercase opacity-80">Districts Covered</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-headline-lg text-headline-lg mb-xs tabular-nums" id="stat-4">0</span>
+<span class="font-label-sm text-label-sm uppercase opacity-80">Lives Impacted</span>
+</div>
+</div>
+<div class="max-w-2xl mx-auto glass-panel p-lg rounded-2xl border-white/20">
+<h3 class="font-headline-md text-headline-md mb-md">Can't find an event near you?</h3>
+<p class="font-body-lg text-body-lg mb-lg opacity-90">Start a local chapter or organize a community meetup. We provide the tools and support you need to lead.</p>
+<button class="bg-on-primary-container text-primary px-xl py-sm rounded-xl font-label-sm text-label-sm uppercase tracking-widest font-bold hover:bg-white transition-all shadow-xl">
+                        START A CHAPTER
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest text-on-primary-fixed-variant">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-md w-full px-gutter py-xl max-w-container-max mx-auto">
+<div class="flex flex-col gap-sm">
+<div class="font-display-lg text-headline-md text-on-primary-container">DYFI</div>
+<p class="font-body-md text-body-md opacity-70">Democratic Youth Federation of India. Building a progressive future through collective action.</p>
+</div>
+<div>
+<h4 class="font-label-sm text-label-sm text-primary-fixed font-bold mb-md uppercase tracking-widest">Quick Links</h4>
+<ul class="flex flex-col gap-xs font-body-md text-body-md">
+<li><a class="text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all" href="#">Our Manifesto</a></li>
+<li><a class="text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all" href="#">Membership FAQ</a></li>
+<li><a class="text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all" href="#">Media Center</a></li>
+<li><a class="text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all" href="#">Regional Offices</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-sm text-label-sm text-primary-fixed font-bold mb-md uppercase tracking-widest">Legal</h4>
+<ul class="flex flex-col gap-xs font-body-md text-body-md">
+<li><a class="text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all" href="#">Privacy Policy</a></li>
+<li><a class="text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all" href="#">Terms of Service</a></li>
+<li><a class="text-on-secondary-fixed-variant hover:text-on-primary-container hover:underline transition-all" href="#">Donation Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-sm text-label-sm text-primary-fixed font-bold mb-md uppercase tracking-widest">Newsletter</h4>
+<p class="font-body-md text-body-md text-on-secondary-fixed-variant mb-md">Stay updated on our latest campaigns.</p>
+<div class="flex gap-xs">
+<input class="bg-surface-container-high/10 border-outline-variant/30 text-white rounded-lg px-sm py-xs w-full focus:ring-primary focus:border-primary" placeholder="Email address" type="email"/>
+<button class="bg-primary text-on-primary p-xs rounded-lg transition-transform active:scale-95">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="border-t border-outline-variant/10 py-md px-gutter text-center">
+<p class="font-label-sm text-label-sm text-on-secondary-fixed-variant">© 2024 Democratic Youth Federation of India. All Rights Reserved.</p>
+</div>
+</footer>
+<script>
+        // Countdown Timer Logic
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const target = now + (8 * 24 * 60 * 60 * 1000) + (14 * 60 * 60 * 1000) + (42 * 60 * 1000); // 8 days from now for demo
+            
+            setInterval(() => {
+                const current = new Date().getTime();
+                const diff = target - current;
+                
+                const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                const s = Math.floor((diff % (1000 * 60)) / 1000);
+                
+                document.getElementById('days').innerText = d.toString().padStart(2, '0');
+                document.getElementById('hours').innerText = h.toString().padStart(2, '0');
+                document.getElementById('minutes').innerText = m.toString().padStart(2, '0');
+                document.getElementById('seconds').innerText = s.toString().padStart(2, '0');
+            }, 1000);
+        }
+
+        // Animated Counters Logic
+        function animateValue(obj, start, end, duration, suffix = "") {
+            let startTimestamp = null;
+            const step = (timestamp) => {
+                if (!startTimestamp) startTimestamp = timestamp;
+                const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                obj.innerHTML = Math.floor(progress * (end - start) + start).toLocaleString() + suffix;
+                if (progress < 1) {
+                    window.requestAnimationFrame(step);
+                }
+            };
+            window.requestAnimationFrame(step);
+        }
+
+        // Intersection Observer for triggering animations
+        const observerOptions = {
+            threshold: 0.5
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateValue(document.getElementById('stat-1'), 0, 1420, 2000, "+");
+                    animateValue(document.getElementById('stat-2'), 0, 85000, 2500, "+");
+                    animateValue(document.getElementById('stat-3'), 0, 640, 2000);
+                    animateValue(document.getElementById('stat-4'), 0, 1000000, 3000, "+");
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        window.addEventListener('load', () => {
+            updateCountdown();
+            const statsSection = document.getElementById('stat-1').closest('section');
+            observer.observe(statsSection);
+        });
+    </script>
+</body></html>
