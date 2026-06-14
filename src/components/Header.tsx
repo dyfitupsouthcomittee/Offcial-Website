@@ -27,7 +27,7 @@ export default function Header({ orgName = 'DYFI' }: { orgName?: string }) {
 
   return (
     <header className="fixed top-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm dark:bg-black/60">
-      <nav className="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-16">
+      <nav className="flex justify-between items-center w-full px-6 md:px-12 lg:px-16 max-w-none mx-auto h-16">
         <Link href="/" className="flex items-center gap-xs">
           <Image
             src="/logo.png"
