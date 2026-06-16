@@ -5,8 +5,10 @@ import { supabase } from '@/lib/supabase';
 import { uploadImage } from '@/lib/storage';
 import { Plus, Edit2, Trash2, X, Upload, Loader2, Star, CheckCircle } from 'lucide-react';
 
+import { UpcomingEvent } from '@/lib/db';
+
 export default function AdminUpcomingEventsPage() {
-  const [upcomingEvents, setUpcomingEvents] = useState<any[]>([]);
+  const [upcomingEvents, setUpcomingEvents] = useState<UpcomingEvent[]>([]);
   const [loading, setLoading] = useState(true);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [submitLoading, setSubmitLoading] = useState(false);
@@ -24,8 +26,10 @@ export default function AdminUpcomingEventsPage() {
   const [isFeatured, setIsFeatured] = useState(false);
   const [status, setStatus] = useState<'Draft' | 'Published' | 'Archived'>('Published');
 
-  const fetchUpcomingEvents = async () => {
-    setLoading(true);
+  const fetchUpcomingEvents = async (showLoading = false) => {
+    if (showLoading) {
+      setLoading(true);
+    }
     const { data, error: fetchError } = await supabase
       .from('upcoming_events')
       .select('*')
@@ -37,7 +41,9 @@ export default function AdminUpcomingEventsPage() {
   };
 
   useEffect(() => {
-    fetchUpcomingEvents();
+    Promise.resolve().then(() => {
+      fetchUpcomingEvents();
+    });
   }, []);
 
   const openAddModal = () => {
@@ -55,7 +61,7 @@ export default function AdminUpcomingEventsPage() {
     setIsModalOpen(true);
   };
 
-  const openEditModal = (evt: any) => {
+  const openEditModal = (evt: UpcomingEvent) => {
     setEditId(evt.id);
     setTitle(evt.title);
     setDescription(evt.description);
@@ -96,7 +102,7 @@ export default function AdminUpcomingEventsPage() {
     }
   };
 
-  const handleMarkAsCompleted = async (evt: any) => {
+  const handleMarkAsCompleted = async (evt: UpcomingEvent) => {
     if (!confirm(`Mark "${evt.title}" as completed? This will move it to the Conducted Events list.`)) return;
 
     setLoading(true);
@@ -223,6 +229,7 @@ export default function AdminUpcomingEventsPage() {
                     <td className="py-md px-sm">
                       <div className="w-16 h-10 rounded overflow-hidden bg-gray-100 relative">
                         {evt.banner_url ? (
+                          // eslint-disable-next-line @next/next/no-img-element
                           <img src={evt.banner_url} alt={evt.title} className="w-full h-full object-cover" />
                         ) : (
                           <div className="w-full h-full flex items-center justify-center text-[8px] text-gray-400">No Img</div>
@@ -406,7 +413,7 @@ export default function AdminUpcomingEventsPage() {
                   <label className="font-mono text-xs text-on-surface-variant uppercase font-bold">Status</label>
                   <select
                     value={status}
-                    onChange={(e) => setStatus(e.target.value as any)}
+                    onChange={(e) => setStatus(e.target.value as 'Draft' | 'Published' | 'Archived')}
                     className="w-full bg-white dark:bg-black border border-outline-variant/30 rounded-lg px-md py-xs text-sm focus:outline-none focus:ring-1 focus:ring-primary text-on-surface"
                   >
                     <option value="Published">Published</option>

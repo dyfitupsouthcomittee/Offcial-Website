@@ -12,6 +12,15 @@ import {
   Trash2
 } from 'lucide-react';
 
+interface ContactMessage {
+  id: string;
+  name: string;
+  email: string;
+  phone: string | null;
+  message: string;
+  created_at: string;
+}
+
 export default function AdminOverviewPage() {
   const [stats, setStats] = useState({
     totalEvents: 0,
@@ -19,7 +28,7 @@ export default function AdminOverviewPage() {
     totalLeaders: 0,
     subscribers: 0,
   });
-  const [messages, setMessages] = useState<any[]>([]);
+  const [messages, setMessages] = useState<ContactMessage[]>([]);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {

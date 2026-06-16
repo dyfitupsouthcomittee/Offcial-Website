@@ -3,10 +3,11 @@
 import React, { useEffect, useState } from 'react';
 import { supabase } from '@/lib/supabase';
 import { uploadImage } from '@/lib/storage';
-import { Plus, Edit2, Trash2, X, Upload, Loader2, Link } from 'lucide-react';
+import { Plus, Edit2, Trash2, X, Upload, Loader2 } from 'lucide-react';
+import { Leader } from '@/lib/db';
 
 export default function AdminLeadershipPage() {
-  const [leaders, setLeaders] = useState<any[]>([]);
+  const [leaders, setLeaders] = useState<Leader[]>([]);
   const [loading, setLoading] = useState(true);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [submitLoading, setSubmitLoading] = useState(false);
@@ -25,8 +26,10 @@ export default function AdminLeadershipPage() {
   const [imageUrl, setImageUrl] = useState('');
   const [sortOrder, setSortOrder] = useState(0);
 
-  const fetchLeaders = async () => {
-    setLoading(true);
+  const fetchLeaders = async (showLoading = false) => {
+    if (showLoading) {
+      setLoading(true);
+    }
     const { data, error: fetchError } = await supabase
       .from('leaders')
       .select('*')
@@ -38,7 +41,9 @@ export default function AdminLeadershipPage() {
   };
 
   useEffect(() => {
-    fetchLeaders();
+    Promise.resolve().then(() => {
+      fetchLeaders();
+    });
   }, []);
 
   const openAddModal = () => {
@@ -57,7 +62,7 @@ export default function AdminLeadershipPage() {
     setIsModalOpen(true);
   };
 
-  const openEditModal = (leader: any) => {
+  const openEditModal = (leader: Leader) => {
     setEditId(leader.id);
     setName(leader.name);
     setDesignation(leader.designation);
@@ -193,6 +198,7 @@ export default function AdminLeadershipPage() {
                     <td className="py-md px-sm">
                       <div className="w-10 h-10 rounded-full overflow-hidden bg-gray-100 relative">
                         {leader.profile_image_url ? (
+                          // eslint-disable-next-line @next/next/no-img-element
                           <img src={leader.profile_image_url} alt={leader.name} className="w-full h-full object-cover" />
                         ) : (
                           <div className="w-full h-full flex items-center justify-center font-display text-sm font-bold text-primary bg-primary/10">
@@ -290,7 +296,7 @@ export default function AdminLeadershipPage() {
                   <label className="font-mono text-xs text-on-surface-variant uppercase font-bold">Category</label>
                   <select
                     value={category}
-                    onChange={(e) => setCategory(e.target.value as any)}
+                    onChange={(e) => setCategory(e.target.value as 'State' | 'District' | 'Local')}
                     className="w-full bg-white dark:bg-black border border-outline-variant/30 rounded-lg px-md py-xs text-sm focus:outline-none focus:ring-1 focus:ring-primary text-on-surface"
                   >
                     <option value="State">State Leadership</option>

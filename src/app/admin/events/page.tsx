@@ -3,10 +3,11 @@
 import React, { useEffect, useState } from 'react';
 import { supabase } from '@/lib/supabase';
 import { uploadImage } from '@/lib/storage';
-import { Plus, Edit2, Trash2, X, Upload, Loader2, Star, CheckCircle } from 'lucide-react';
+import { Plus, Edit2, Trash2, X, Upload, Loader2, Star } from 'lucide-react';
+import { Event } from '@/lib/db';
 
 export default function AdminEventsPage() {
-  const [events, setEvents] = useState<any[]>([]);
+  const [events, setEvents] = useState<Event[]>([]);
   const [loading, setLoading] = useState(true);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [submitLoading, setSubmitLoading] = useState(false);
@@ -32,8 +33,10 @@ export default function AdminEventsPage() {
     'Other',
   ];
 
-  const fetchEvents = async () => {
-    setLoading(true);
+  const fetchEvents = async (showLoading = false) => {
+    if (showLoading) {
+      setLoading(true);
+    }
     const { data, error: fetchError } = await supabase
       .from('events')
       .select('*')
@@ -45,7 +48,9 @@ export default function AdminEventsPage() {
   };
 
   useEffect(() => {
-    fetchEvents();
+    Promise.resolve().then(() => {
+      fetchEvents();
+    });
   }, []);
 
   const openAddModal = () => {
@@ -62,7 +67,7 @@ export default function AdminEventsPage() {
     setIsModalOpen(true);
   };
 
-  const openEditModal = (evt: any) => {
+  const openEditModal = (evt: Event) => {
     setEditId(evt.id);
     setTitle(evt.title);
     setDescription(evt.description);
@@ -194,6 +199,7 @@ export default function AdminEventsPage() {
                     <td className="py-md px-sm">
                       <div className="w-16 h-10 rounded overflow-hidden bg-gray-100 relative">
                         {evt.featured_image_url ? (
+                          // eslint-disable-next-line @next/next/no-img-element
                           <img src={evt.featured_image_url} alt={evt.title} className="w-full h-full object-cover" />
                         ) : (
                           <div className="w-full h-full flex items-center justify-center text-[8px] text-gray-400">No Img</div>
@@ -363,7 +369,7 @@ export default function AdminEventsPage() {
                   <label className="font-mono text-xs text-on-surface-variant uppercase font-bold">Status</label>
                   <select
                     value={status}
-                    onChange={(e) => setStatus(e.target.value as any)}
+                    onChange={(e) => setStatus(e.target.value as 'Draft' | 'Published' | 'Archived')}
                     className="w-full bg-white dark:bg-black border border-outline-variant/30 rounded-lg px-md py-xs text-sm focus:outline-none focus:ring-1 focus:ring-primary text-on-surface"
                   >
                     <option value="Published">Published</option>

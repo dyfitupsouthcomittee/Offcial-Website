@@ -23,7 +23,7 @@ export async function uploadImage(file: File): Promise<{ url: string | null; err
       .getPublicUrl(filePath);
 
     return { url: data.publicUrl };
-  } catch (err: any) {
-    return { url: null, error: err.message };
+  } catch (err) {
+    return { url: null, error: err instanceof Error ? err.message : 'Unknown error' };
   }
 }

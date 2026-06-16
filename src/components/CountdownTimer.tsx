@@ -25,7 +25,9 @@ export default function CountdownTimer({ targetDate, targetTime }: CountdownTime
       };
     };
 
-    setTimeLeft(calculateTimeLeft());
+    Promise.resolve().then(() => {
+      setTimeLeft(calculateTimeLeft());
+    });
 
     const timer = setInterval(() => {
       setTimeLeft(calculateTimeLeft());

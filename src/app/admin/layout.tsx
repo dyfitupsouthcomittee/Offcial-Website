@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import Image from 'next/image';
 import { supabase } from '@/lib/supabase';
+import { User } from '@supabase/supabase-js';
 import {
   LayoutDashboard,
   CalendarDays,
@@ -15,14 +16,15 @@ import {
   LogOut,
   Menu,
   X,
-  Loader2
+  Loader2,
+  ArrowLeft
 } from 'lucide-react';
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const router = useRouter();
   const [loading, setLoading] = useState(true);
-  const [user, setUser] = useState<any>(null);
+  const [user, setUser] = useState<User | null>(null);
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
 
   // If we are on the login page, render children directly without auth wrapping/sidebar
@@ -79,6 +81,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   }
 
   const menuItems = [
+    { name: 'Back to Website', href: '/', icon: ArrowLeft },
     { name: 'Overview', href: '/admin', icon: LayoutDashboard },
     { name: 'Conducted Events', href: '/admin/events', icon: CalendarDays },
     { name: 'Upcoming Events', href: '/admin/upcoming', icon: CalendarClock },

@@ -5,15 +5,25 @@ import { supabase } from '@/lib/supabase';
 import { uploadImage } from '@/lib/storage';
 import { Upload, Trash2, Copy, Check, Loader2, Image as ImageIcon } from 'lucide-react';
 
+interface MediaImage {
+  id: string | null;
+  name: string;
+  url: string;
+  size: number;
+  created_at: string | null;
+}
+
 export default function AdminMediaPage() {
-  const [images, setImages] = useState<any[]>([]);
+  const [images, setImages] = useState<MediaImage[]>([]);
   const [loading, setLoading] = useState(true);
   const [uploading, setUploading] = useState(false);
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
 
-  const fetchImages = async () => {
-    setLoading(true);
+  const fetchImages = async (showLoading = false) => {
+    if (showLoading) {
+      setLoading(true);
+    }
     setError(null);
     try {
       const { data, error: listError } = await supabase.storage
@@ -38,15 +48,17 @@ export default function AdminMediaPage() {
         }) : [];
         setImages(imageList);
       }
-    } catch (err: any) {
-      setError(err.message);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Unknown error');
     } finally {
       setLoading(false);
     }
   };
 
   useEffect(() => {
-    fetchImages();
+    Promise.resolve().then(() => {
+      fetchImages();
+    });
   }, []);
 
   const handleUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -85,7 +97,7 @@ export default function AdminMediaPage() {
     fetchImages();
   };
 
-  const copyToClipboard = (url: string, id: string) => {
+  const copyToClipboard = (url: string, id: string | null) => {
     navigator.clipboard.writeText(url);
     setCopiedId(id);
     setTimeout(() => setCopiedId(null), 2000);
@@ -144,6 +156,7 @@ export default function AdminMediaPage() {
             >
               {/* Thumbnail */}
               <div className="h-32 bg-gray-50 dark:bg-black relative overflow-hidden flex items-center justify-center">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={img.url} alt={img.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
               </div>
 
