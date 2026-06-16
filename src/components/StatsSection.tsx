@@ -19,7 +19,6 @@ function StatItem({ target, label, suffix = '' }: StatItemProps) {
         const entry = entries[0];
         if (entry.isIntersecting && !animatedRef.current) {
           animatedRef.current = true;
-          let start = 0;
           const duration = 2000; // 2 seconds
           const startTime = performance.now();
 

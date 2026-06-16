@@ -3,7 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getEventById, getEvents } from '@/lib/db';
-import { Calendar, MapPin, Tag, ArrowLeft } from 'lucide-react';
+import { Calendar, MapPin, ArrowLeft } from 'lucide-react';
 
 export const revalidate = 0;
 
